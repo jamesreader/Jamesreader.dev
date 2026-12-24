@@ -28,9 +28,11 @@ My home lab is where I experiment and learn, and it's what let me build the loca
 
 ## Building for Others
 
-My work through Reader & Associates focuses on organizations that need AI capabilities and solid IT infrastructure but can't (or shouldn't) pay enterprise prices. Government agencies, small businesses, specialized contractors. I build managed IT solutions and web applications tailored to their actual needs — not cookie-cutter packages.
+I’ve run Reader & Associates since 2014. Through Southwest Digital Solutions, I help small teams connect their calendars, forms, documents and existing software. The first question I ask is what someone has to enter twice. From there we can usually identify a small, useful first project.
 
-Every engagement follows the same pattern: understand the domain, identify where AI creates genuine leverage (not where it sounds impressive), build the minimum viable solution, and iterate based on real usage. No 18-month implementation plans. No six-figure discovery phases. Build the thing, ship it, make it better.
+One of my favorite examples is the meeting calendar I built in my role at Edgewood. Scheduling a meeting also schedules the livestream. When the meeting starts, the music in the chambers fades automatically. I use AI extensively when I build software, but a calendar and a clock are enough to make that particular decision.
+
+For workflow consulting, custom applications or managed IT, email [james@swds.biz](mailto:james@swds.biz).
 
 ## Certifications & Education
 

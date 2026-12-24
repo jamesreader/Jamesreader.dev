@@ -9,6 +9,18 @@ audience_tags: [consulting, technical, personal]
 order: 4
 ---
 
+## What happens when the clerk schedules a commission meeting in Edgewood?
+
+One calendar entry schedules a YouTube livestream, queues a subscriber alert for human approval and fades the music in the commission chambers when the meeting starts. The attached agenda goes into the document system behind the public records portal.
+
+## Does the clerk still write the agenda and minutes?
+
+The agenda request tool feeds a builder that drafts more than 90% of the agenda using the clerk’s previous agendas as examples. It also prepares an outline for the minutes. Filling that outline from the recorded meeting is still in development.
+
+## Why the document management system started with filenames
+
+A colleague wanted a standard for naming files. James wondered why finding a document should depend on whether someone followed that standard. His first goal was to rename incoming files automatically. The resulting document management system (DMS) reads documents with a vision model at ingestion and makes them searchable by content. It also serves as a library for policies, applications and templates that staff revise over time. The same underlying documents provide context for the public records portal and the town website assistant.
+
 ## The Short Version
 
 James runs IT for the Town of Edgewood, a small town in New Mexico. The whole department is two people covering eight sites, including a police department that never closes. Instead of buying most of the town's internal software, James builds it himself and runs it on hardware the town already owns. The current lineup includes employee onboarding and offboarding automation with equipment tracking, a central document platform tied to the public records portal at records.edgewood-nm.gov, the clerk's IPRA fulfillment tools, and the AI assistant on the town website at edgewood-nm.gov, and a handful of small web apps that replaced spreadsheets and email chains.
@@ -67,6 +79,8 @@ The portal has a page for browsing past records requests and the records release
 ## The IPRA Fulfillment Tools (Internal)
 
 New Mexico's Inspection of Public Records Act (IPRA) sets the rules for how a town answers public records requests. At Edgewood, the town clerk works requests in internal-only IPRA fulfillment tools that James built. The IPRA tools are where the clerk manages the request. They are not where the documents go. The central document platform is both the path and the storage for released records: when the clerk releases records, the document platform carries them out (the path) and keeps them afterward (the storage). The IPRA tools never hold their own copies; a request simply points at the documents in the platform.
+
+The request workflow brings portal and mailbox requests together, acknowledges intake and helps the clerk collect responsive material. Messages are deduplicated and ranked for relevance. The clerk chooses what to include, individually or in groups, before a response packet is released.
 
 Because every release goes through and lands in the document platform, one action from the clerk does two jobs: the records are emailed to the requester, and they become public on the records portal, which reads from the platform. That second half matters. Once a released record is public, the next person asking a similar question can find it on the portal, get it suggested while typing their request, or get it from the site assistant, instead of starting a new request. Fulfilling one request quietly heads off the next.
 
