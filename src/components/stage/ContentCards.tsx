@@ -417,6 +417,9 @@ export function CTACard({ headline, subtext, buttonText, email }: {
         >
           {buttonText}
         </a>
+        <a href="https://swds.biz/" className="block mt-4 font-sans text-sm text-turquoise hover:underline">
+          Explore Managed Business Automation &rarr;
+        </a>
       </div>
     </motion.div>
   );

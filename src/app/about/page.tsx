@@ -143,7 +143,7 @@ export default function AboutPage() {
         {/* Location */}
         <div className="border-t border-stone-dark/20 dark:border-dark-border/20 pt-10">
           <p className="font-sans text-charcoal/60 dark:text-dark-muted leading-relaxed">
-            Based in Moriarty, New Mexico. Available for consulting, collaboration, and interesting problems.
+            I run <a href="https://swds.biz/" className="text-turquoise underline">Southwest Digital Solutions</a> from Moriarty, New Mexico. Through <a href="https://swds.biz/business-automation.html" className="text-turquoise underline">Managed Business Automation</a>, I work with teams to find where jobs stall, fix the technology behind them and keep improving the process as the business changes.
             <br />
             <a href="mailto:james@swds.biz" className="text-turquoise hover:underline">
               james@swds.biz

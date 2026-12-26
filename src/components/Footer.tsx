@@ -42,6 +42,9 @@ export default function Footer() {
               <a href="https://github.com/jamesreader" target="_blank" rel="noopener noreferrer" className="text-sm text-charcoal/60 dark:text-dark-muted hover:text-turquoise transition-colors">
                 GitHub
               </a>
+              <a href="https://swds.biz/" className="text-sm text-charcoal/60 dark:text-dark-muted hover:text-turquoise transition-colors">
+                Southwest Digital Solutions
+              </a>
               <a href="mailto:james@swds.biz" className="text-sm text-charcoal/60 dark:text-dark-muted hover:text-turquoise transition-colors">
                 james@swds.biz
               </a>

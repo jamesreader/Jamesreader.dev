@@ -205,6 +205,11 @@ export default function WorkPage() {
                   ))}
                 </ul>
 
+                {project.id === 'edgewood-tools' && (
+                  <a href="https://swds.biz/edgewood.html" className="block mb-3 font-sans text-sm text-turquoise hover:underline">
+                    How I connected meeting schedules, livestreams and public records &rarr;
+                  </a>
+                )}
                 {project.link && (
                   <a
                     href={project.link}
